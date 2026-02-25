@@ -1,0 +1,1 @@
+# ClaimVision-ML\n\n**ClaimVision: ML Predictive Analytics - Predictive machine learning pipeline using scikit-learn and PyTorch to classify anomalies.**\n\n## Tech Stack\n- PyTorch\n- scikit-learn\n- Pandas\n- NumPy\n- SQL\n
